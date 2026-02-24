@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (in case of future tooling)
+node_modules/
+package-lock.json
+
+# Packed extension
+*.zip
+*.crx
+*.pem
